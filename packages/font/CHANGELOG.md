@@ -1,3 +1,22 @@
+## [devicons-v2.5.0](https://github.com/vorillaz/devicons/compare/devicons-v2.4.0...devicons-v2.5.0) (2026-12-13)
+
+### Features
+
+* add clickup icon ([2fa44db](https://github.com/vorillaz/devicons/commit/2fa44db0b5df8abe70e722166f92d83f2b2a9ab6))
+* add official Aspire icons ([cea62cf](https://github.com/vorillaz/devicons/commit/cea62cf1906a02654c65d1f6e9a3729799995ae7))
+* add pi-dev icon ([e61ab87](https://github.com/vorillaz/devicons/commit/e61ab8775ee930e9ba79f99165cced15b8d3c50d))
+* add pocket-id icon ([7fd3d10](https://github.com/vorillaz/devicons/commit/7fd3d101de85154d8c531a7c8424253a19206df4))
+* update netlify icons to new logo ([79d530d](https://github.com/vorillaz/devicons/commit/79d530df7ff4139aa8840310fc79f6814847ae46))
+
+### Bug Fixes
+
+* **icons:** drop editor attributes from bytedance and fennel ([f79ab72](https://github.com/vorillaz/devicons/commit/f79ab72e6644a2e038876c9c831999d32a426521))
+* **icons:** make netlify mono path font-safe ([de9b0a6](https://github.com/vorillaz/devicons/commit/de9b0a64ad0e4e497c5892117341837283fd96a5))
+* **icons:** optimize pocket-id svgs and pin codepoint ([a6eb623](https://github.com/vorillaz/devicons/commit/a6eb623e0d79dcab6b4b0d48ce2ca243a99fa554))
+* **icons:** update ubuntu to the 2022 logo ([e9160b4](https://github.com/vorillaz/devicons/commit/e9160b4de94dbd82076491c09a5abd612aab0024))
+* **icons:** use the square ubuntu app icon layout ([072de1a](https://github.com/vorillaz/devicons/commit/072de1a3f929d21f016140f46bd16282219eebc2))
+* resize pocket-id ([e1d1679](https://github.com/vorillaz/devicons/commit/e1d16798e5bf660126b6d93bb8085dcaa5bb3167))
+
 ## [devicons-v2.4.0](https://github.com/vorillaz/devicons/compare/devicons-v2.3.0...devicons-v2.4.0) (2026-10-13)
 
 ### Features
