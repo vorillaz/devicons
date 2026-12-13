@@ -3,7 +3,7 @@ import fs from "node:fs";
 import fsp from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import fastGlob from "fast-glob";
-import { checkIfFileExists } from "./utils";
+import { checkIfFileExists, listedIcons } from "./utils";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "../../..");
@@ -34,10 +34,12 @@ const scaffoldMdx = async () => {
   ensure(MDX_DIR);
   const icons = await fastGlob(path.join(CORE_EXPORT, "icons/*.svg"));
   icons.sort();
+  const listed = listedIcons(MDX_DIR);
   let created = 0;
   for (const icon of icons) {
     const basename = path.basename(icon, ".svg");
     if (basename.includes("-icon") || basename.includes("-alt")) continue;
+    if (listed.has(basename)) continue;
 
     const mdxFile = path.join(MDX_DIR, `${basename}.mdx`);
     if (checkIfFileExists(mdxFile)) continue;

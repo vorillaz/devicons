@@ -2,7 +2,7 @@ import { fileURLToPath } from "url";
 import path from "path";
 import fastGlob from "fast-glob";
 import fs from "fs";
-import { checkIfFileExists } from "./utils";
+import { checkIfFileExists, listedIcons } from "./utils";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -13,6 +13,7 @@ const run = async () => {
     "../../../packages/core/export-files"
   );
   const icons = await fastGlob(path.join(coreExportFiles, "icons/*.svg"));
+  const listed = listedIcons(path.join(__dirname, "../src/content/icons"));
 
   for (const icon of icons) {
     const iconName = path.basename(icon);
@@ -23,7 +24,11 @@ const run = async () => {
       `${basename}.mdx`
     );
     if (!checkIfFileExists(mdxFile)) {
-      if (basename.includes("-icon") || basename.includes("-alt")) {
+      if (
+        basename.includes("-icon") ||
+        basename.includes("-alt") ||
+        listed.has(basename)
+      ) {
         console.log(basename, "skip");
         continue;
       }
